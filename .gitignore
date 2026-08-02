@@ -1,0 +1,72 @@
+# Sequencing data — never commit. Lives on Phoenix under
+# /private/groups/migalab/cfortiz/ and is unpublished lab data.
+*.bam
+*.bam.bai
+*.bai
+*.cram
+*.crai
+*.sam
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.pod5
+*.fast5
+*.blow5
+
+# References and annotation — large, rebuildable from public sources
+*.fa
+*.fa.fai
+*.fasta
+*.gtf
+*.gtf.gz
+*.gff
+*.gff3
+*.db
+
+# Count matrices, pileups, DE results — derived unpublished data
+*counts.tsv
+*pileup.bed
+*pileup.bed.gz
+*_raw.csv
+*_shrunk.csv
+*_diag.csv
+
+# Cluster job logs
+*.out
+*.err
+slurm-*.out
+logs/
+
+# Environments and caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS and editor noise
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Credentials — nothing of this shape should ever be staged
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.git-credentials
+.netrc
+*token*
+*secret*
